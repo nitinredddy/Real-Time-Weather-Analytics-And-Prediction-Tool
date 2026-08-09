@@ -1,38 +1,10 @@
 # Real-time Weather Analytics and Prediction Tool
 
-**Project ID:** P23  
-**Course:** UE23CS341A  
-**Academic Year:** 2025  
-**Semester:** 5th Sem  
-**Campus:** EC  
-**Branch:** CSE  
-**Section:** G  
-**Team:** Tempest Techies
-
 ## 📋 Project Description
 
 An advanced weather application that not only displays current conditions but also analyzes historical weather patterns and provides basic predictions using statistical models. The system would include data visualization, API integration, and basic machine learning implementation for weather forecasting.
 
 This repository contains the source code and documentation for the Real-time Weather Analytics and Prediction Tool project, developed as part of the UE23CS341A course at PES University.
-
-## 🧑‍💻 Development Team (Tempest Techies)
-
-- [@parvashah305](https://github.com/parvashah305) - Scrum Master
-- [@PavanSaxena](https://github.com/PavanSaxena) - Developer Team
-- [@pes2ug23cs401](https://github.com/pes2ug23cs401) - Developer Team
-- [@pes2ug23cs412](https://github.com/pes2ug23cs412) - Developer Team
-
-## 👨‍🏫 Teaching Assistant
-
-- [@Omicarr](https://github.com/Omicarr)
-- [@PES2UG22CS175](https://github.com/PES2UG22CS175)
-- [@PES2UG22CS190](https://github.com/PES2UG22CS190)
-- [@Accuracy-exe](https://github.com/Accuracy-exe)
-
-## 👨‍⚖️ Faculty Supervisor
-
-- [@sheela824](https://github.com/sheela824)
-
 
 ## 🚀 Getting Started
 
@@ -113,8 +85,3 @@ npm run test:coverage
 This project is developed for educational purposes as part of the PES University UE23CS341A curriculum.
 
 ---
-
-**Course:** UE23CS341A  
-**Institution:** PES University  
-**Academic Year:** 2025  
-**Semester:** 5th Sem
