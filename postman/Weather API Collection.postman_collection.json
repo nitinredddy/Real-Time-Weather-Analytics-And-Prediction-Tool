@@ -1,0 +1,188 @@
+{
+	"info": {
+		"_postman_id": "37717113-8550-45e2-9048-53b50fa5986f",
+		"name": "Weather API Collection",
+		"description": "Postman collection for Weather Service (Live, History, CRUD, Predictions)",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "39620156"
+	},
+	"item": [
+		{
+			"name": "Create Weather Record (Manual)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"location\": \"Bangalore\",\n  \"temperature\": 27,\n  \"humidity\": 60,\n  \"pressure\": 1010,\n  \"recordedAt\": \"2025-01-01T10:00:00Z\"\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "List Weather Records",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Single Weather Record",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/:id",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						":id"
+					],
+					"variable": [
+						{
+							"key": "id",
+							"value": ""
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Weather Record",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/:id",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						":id"
+					],
+					"variable": [
+						{
+							"key": "id",
+							"value": ""
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Fetch Live Weather",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/live/{{city}}",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"live",
+						"{{city}}"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Weather History",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/history/{{city}}?from=&to=&country=",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"history",
+						"{{city}}"
+					],
+					"query": [
+						{
+							"key": "from",
+							"value": ""
+						},
+						{
+							"key": "to",
+							"value": ""
+						},
+						{
+							"key": "country",
+							"value": ""
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Predict Weather",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/predict/{{city}}?method=moving-average&days=3",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"predict",
+						"{{city}}"
+					],
+					"query": [
+						{
+							"key": "method",
+							"value": "moving-average"
+						},
+						{
+							"key": "days",
+							"value": "3"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:5000/api"
+		},
+		{
+			"key": "city",
+			"value": "Bangalore"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+# CODEOWNERS file for repository access control
+# https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Global owners - these users are requested for review when anyone opens a pull request
+* @parvashah305 @PavanSaxena @pes2ug23cs401 @pes2ug23cs412 @Omicarr @PES2UG22CS175 @PES2UG22CS190 @Accuracy-exe @sheela824
+
+# Specific file/folder ownership
+# Documentation
+docs/ @parvashah305 @PavanSaxena @pes2ug23cs401 @pes2ug23cs412 @Omicarr @PES2UG22CS175 @PES2UG22CS190 @Accuracy-exe @sheela824
+
+# Configuration files
+*.json @parvashah305 @PavanSaxena @pes2ug23cs401 @pes2ug23cs412 @Omicarr @PES2UG22CS175 @PES2UG22CS190 @Accuracy-exe @sheela824
+*.yml @parvashah305 @PavanSaxena @pes2ug23cs401 @pes2ug23cs412 @Omicarr @PES2UG22CS175 @PES2UG22CS190 @Accuracy-exe @sheela824
+*.yaml @parvashah305 @PavanSaxena @pes2ug23cs401 @pes2ug23cs412 @Omicarr @PES2UG22CS175 @PES2UG22CS190 @Accuracy-exe @sheela824
+
+# Student IDs for reference:
+# parvashah305, PavanSaxena, pes2ug23cs401, pes2ug23cs412

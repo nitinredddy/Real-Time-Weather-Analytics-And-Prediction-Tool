@@ -1,0 +1,14 @@
+.env
+node_modules/
+
+# macOS
+.DS_Store
+
+# Build and cache directories
+dist/
+.vite/
+bun.lockb
+
+# IDE
+.vscode/
+.idea/
