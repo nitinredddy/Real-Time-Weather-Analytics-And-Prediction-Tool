@@ -11,4 +11,4 @@ bun.lockb
 
 # IDE
 .vscode/
-.idea/
+.idea/src/backend/.env.test
